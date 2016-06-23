@@ -12,7 +12,7 @@ Na release 01, o desenvolvimento do projeto foi realizado a partir de uma aborda
 
 As funcionalidades planejadas, tiveram de forma geral a sua conclusão e um bom andamento na implementação, durante as releases. Considerações sobre qualidade de código e projeto, além de princípios metodológicos foram mantidos durante todo o projeto, trazendo respectivamente seus valores. Erros de planejamento aconteceram e já eram esperados, dada a inexperiência dos membros da equipe, mas foram mitigados ao longo das releases, e isso pode ser visto claramente em nossos gráficos de custo.
 
-Percebemos a importância de trabalhar em equipe, e percebemos como a equipe abraçou a ideia do projeto e gostou de trabalhar integrada, deste projeto temos a certeza que além de um bom produto,longas amizades foram geradas.
+Reafirmamos e constatamos ainda mais a importância de trabalhar em equipe, além de percebemos como a equipe abraçou a ideia do projeto e gostou de trabalhar integrada. Deste projeto temos a certeza que além de um bom produto construído, longas amizades foram geradas e serão guardadas por longa data.
 
 ####Agradecimentos
 
