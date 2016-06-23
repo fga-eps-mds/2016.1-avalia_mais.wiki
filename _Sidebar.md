@@ -6,8 +6,10 @@
 * [Wiki Redmine UnB - FGa](http://lappis.unb.br/redmine/projects/grupo-4-dados-do-consumidor/wiki/Wiki)
 
 ##**Release 02**
+* [Cerimônias](https://github.com/fga-gpp-mds/2016.1-avalia_mais/wiki/C%C3%AArimonias)
 * [Planejamento](https://github.com/KarineValenca/avalia_mais/wiki/Planejamento-da-Release)
 * [Links](https://github.com/KarineValenca/avalia_mais/wiki/Links)
+
 
 #####**Sprints**
 - [X]  [Sprint - 0](https://github.com/KarineValenca/avalia_mais/wiki/Sprint-0)
