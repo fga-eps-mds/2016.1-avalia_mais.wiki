@@ -14,7 +14,13 @@ As funcionalidades planejadas, tiveram de forma geral a sua conclusão e um bom 
 
 Percebemos a importância de trabalhar em equipe, e percebemos como a equipe abraçou a ideia do projeto e gostou de trabalhar integrada, deste projeto temos a certeza que além de um bom produto,longas amizades foram geradas.
 
-Agradecemos aos monitores,Vinícius Bandeira, João Henrique e Thaiane Braga, que se fizeram presentes e disponíveis durante todo o projeto, e os parabenizamos pelo comprometimento e segurança em nosso equipe e trabalho. Agradecemos também à professora Carla Silva pela disponibilidade constante, pela percepção da importancia de se debater todas as questões da disciplina, e por fazer dessa disciplina um jogo aberto e sem padrão estritamente definido, onde tudo pode ser feito mas tudo deve ser fundamentado. Com isso encerramos esse semestre na certeza que todo esse cenário contribuiu para a constituição de nosso saber e do nosso senso crítico tanto com relação a Engenharia de Software quanto com valores para a vida.
+####Agradecimentos
+
+Agradecemos aos monitores,Vinícius Bandeira, João Henrique e Thaiane Braga, que se fizeram presentes e disponíveis durante todo o projeto, e os parabenizamos pelo comprometimento e segurança em nosso equipe e trabalho. 
+
+Agradecemos também à professora Carla Silva pela disponibilidade constante, pela percepção da importância de se debater todas as questões da disciplina, e por fazer dessa disciplina um jogo aberto e sem padrão estritamente definido, onde tudo pode ser feito mas tudo deve ser fundamentado. 
+
+Com isso encerramos esse semestre na certeza que todo esse cenário contribuiu para a constituição de nosso saber e do nosso senso crítico tanto com relação a Engenharia de Software quanto com valores para a vida.
 
 ####Custo Total do Projeto:
 
