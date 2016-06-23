@@ -1,6 +1,6 @@
 ### Objetivos
 
-A sprint 3 teve por objetivo sanar a dívida de histórias não terminadas anteriormente devido a testes funcionais. Assim, poucas histórias novas foram alocadas para essa sprint, e sendo estas de pontuação mais baixa. Entre elas temos as histórias de Criar FAQ, Editar Comentário e Denunciar Tópico.
+A sprint 2 teve por objetivo sanar a dívida de histórias não terminadas anteriormente devido a testes funcionais. Assim, poucas histórias novas foram alocadas para essa sprint, e sendo estas de pontuação mais baixa. Entre elas temos as histórias de Criar FAQ, Editar Comentário e Denunciar Tópico.
 
 ### Historias
 
@@ -42,5 +42,10 @@ A sprint 3 teve por objetivo sanar a dívida de histórias não terminadas anter
 ![burndown](http://lappis.unb.br/redmine/attachments/download/4214/02.png)
 
 ### Cobertura
+![Cobertura Sprint 02](http://lappis.unb.br/redmine/attachments/download/4221/Captura%20de%20tela%20de%202016-06-18%20140713.png)
+
+### Análise Estática
+![Análise Estática](http://lappis.unb.br/redmine/attachments/download/4222/Untitled-5.fw.png)
 
 ### Retrospectiva
+![retrospectiva](http://lappis.unb.br/redmine/attachments/download/4220/20160616_095931.jpg)

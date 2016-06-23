@@ -7,16 +7,20 @@
 
 ##**Release 02**
 * [Planejamento](https://github.com/KarineValenca/avalia_mais/wiki/Planejamento-da-Release)
-* [Relatórios Gerais](https://github.com/KarineValenca/avalia_mais/wiki/Relat%C3%B3rios-Gerais)
 * [Links](https://github.com/KarineValenca/avalia_mais/wiki/Links)
 
 #####**Sprints**
 - [X]  [Sprint - 0](https://github.com/KarineValenca/avalia_mais/wiki/Sprint-0)
 - [X]  [Sprint - 1](https://github.com/KarineValenca/avalia_mais/wiki/Sprint-1)
 - [X]  [Sprint - 2](https://github.com/KarineValenca/avalia_mais/wiki/Sprint-2)
-- [ ]  [Sprint - 3](https://github.com/KarineValenca/avalia_mais/wiki/Sprint-3)
+- [X]  [Sprint - 3](https://github.com/KarineValenca/avalia_mais/wiki/Sprint-3)
 - [ ]  [Sprint - 4](https://github.com/KarineValenca/avalia_mais/wiki/Sprint-4)
 
 ##**Colaboradores**
 
 * [Colaboradores](https://github.com/KarineValenca/avalia_mais/wiki/Colaboradores)
+
+##**Post Mortem**
+
+* [GPP](https://github.com/KarineValenca/avalia_mais/wiki/Post-Mortem---GPP)
+* [MDS](https://github.com/KarineValenca/avalia_mais/wiki/Post-Mortem---MDS)
