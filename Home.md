@@ -6,8 +6,14 @@ O projeto denominado de AVALIA+ engloba em seu escopo as principais reclamaçõe
 
 Na release 01, o desenvolvimento do projeto foi realizado a partir de uma abordagem metodológica tradicional, mais precisamente o RUP, com isso toda a documentação e seu desenvolvimento foi mantido dentro do Repositório do [Redmine UnB](http://lappis.unb.br/redmine/projects/grupo-4-dados-do-consumidor/wiki/Wiki).
 
-###Página da Web
-http://avalia-mais.herokuapp.com/
+###Custo Total do Projeto:
 
-###Apresentação
-[Apresentação](https://docs.google.com/presentation/d/12edPCuEeycmEVXmX9KO_7ljXWgU9GG3w3zl8PLaUrVQ/edit?usp=sharing)
+Esse custo engloba: Mão de obra | Servidor | Internet | Aluguel de escritório | Passagem | Materiais de Escritório.
+
+| Metodologia | Release     | Planejado | Agregado|
+|-------------|------------|--------|-------------|
+| Tradicional | Release 01| R$ 70.238,00 | R$ 69.755,17    | 
+| Ágil | Release 02| R$ 15.340,00| R$ 13.744,64 |
+| - | TOTAL | R$ 85.578,00 | R$ 83.499,81 |   
+
+
