@@ -12,7 +12,11 @@ Este repositório foi construindo para dar continuidade ao trabalho desenvolvido
 
 ##Custo Total do Projeto:
 
-Esse custo engloba: Mão de obra | Servidor | Internet | Aluguel de escritório | Passagem | Materiais de Escritório.
+O custo planejado e agregado das duas releases está descrito abaixo, o resultado é próximo do planejado, com a diferença de não ter agregado 13 pontos de histórias propostos na release 02.
+
+* Esse custo engloba: 
+
+Mão de obra | Servidor | Internet | Aluguel de escritório | Passagem | Materiais de Escritório
 
 | Metodologia | Release     | Planejado | Agregado|
 |-------------|------------|--------|-------------|
