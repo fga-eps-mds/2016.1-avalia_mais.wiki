@@ -6,6 +6,20 @@ O projeto denominado de AVALIA+, foi desenvolvido no 1º semestre de 2016, por a
 
 Na release 01, o desenvolvimento do projeto foi realizado a partir de uma abordagem metodológica tradicional, mais precisamente o RUP, com isso toda a documentação e seu desenvolvimento foi mantido dentro do Repositório do [Redmine UnB](http://lappis.unb.br/redmine/projects/grupo-4-dados-do-consumidor/wiki/Wiki).
 
+##Release 02
+
+Este repositório foi construindo para dar continuidade ao trabalho desenvolvido na release 01, e com isso mudar a metodologia de projeto de tradicional para ágil. Então, todo esforço para conclusão desse projeto na release 02 está descrito nessa wiki.
+
+##Custo Total do Projeto:
+
+Esse custo engloba: Mão de obra | Servidor | Internet | Aluguel de escritório | Passagem | Materiais de Escritório.
+
+| Metodologia | Release     | Planejado | Agregado|
+|-------------|------------|--------|-------------|
+| Tradicional | Release 01| R$ 70.238,00 | R$ 69.755,17    | 
+| Ágil | Release 02| R$ 15.340,00| R$ 13.744,64 |
+| - | TOTAL | R$ 85.578,00 | R$ 83.499,81 |   
+
 ##Encerramento do Projeto
 
 ####Planejamento de Funcionalidades
@@ -22,14 +36,6 @@ Agradecemos também à professora Carla Silva pela disponibilidade constante, pe
 
 Com isso encerramos esse semestre na certeza que todo esse cenário contribuiu para a constituição de nosso saber e do nosso senso crítico tanto com relação a Engenharia de Software quanto com valores para a vida.
 
-####Custo Total do Projeto:
 
-Esse custo engloba: Mão de obra | Servidor | Internet | Aluguel de escritório | Passagem | Materiais de Escritório.
-
-| Metodologia | Release     | Planejado | Agregado|
-|-------------|------------|--------|-------------|
-| Tradicional | Release 01| R$ 70.238,00 | R$ 69.755,17    | 
-| Ágil | Release 02| R$ 15.340,00| R$ 13.744,64 |
-| - | TOTAL | R$ 85.578,00 | R$ 83.499,81 |   
 
 
