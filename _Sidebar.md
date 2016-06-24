@@ -3,7 +3,8 @@
 * [Home](https://github.com/KarineValenca/avalia_mais/wiki)
 
 ##**Release 01**
-* [Wiki Redmine UnB - FGa](http://lappis.unb.br/redmine/projects/grupo-4-dados-do-consumidor/wiki/Wiki)
+* [Wiki Redmine UnB - FGA](http://lappis.unb.br/redmine/projects/grupo-4-dados-do-consumidor/wiki/Wiki)
+* [Documento de Arquitetura - Redmine] (http://lappis.unb.br/redmine/projects/grupo-4-dados-do-consumidor/wiki/Documento_de_Arquitetura)
 
 ##**Release 02**
 * [Planejamento](https://github.com/KarineValenca/avalia_mais/wiki/Planejamento-da-Release)
