@@ -8,6 +8,7 @@
 
 ##**Release 02**
 * [Planejamento](https://github.com/KarineValenca/avalia_mais/wiki/Planejamento-da-Release)
+* [Notas da Release](https://github.com/fga-gpp-mds/2016.1-avalia_mais/wiki/Notas-da-Release)
 * [Links](https://github.com/KarineValenca/avalia_mais/wiki/Links)
 
 
