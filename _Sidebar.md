@@ -31,10 +31,5 @@
 ##**Servidor WEB**##
 * [Avalia+](http://avalia-mais.herokuapp.com/)
 
-
-##**Apresentação**##
-* [Apresentação](http://avalia-mais.herokuapp.com/)
-
-
-##**Apresentação**##		
+##**Apresentação**##	
 * [Apresentação](https://docs.google.com/presentation/d/12edPCuEeycmEVXmX9KO_7ljXWgU9GG3w3zl8PLaUrVQ/edit?usp=sharing)
